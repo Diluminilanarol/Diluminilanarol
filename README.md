@@ -55,7 +55,7 @@
 ### 🌐 Connect With Me
 
 <p align="left">
-  <a href="[https://www.linkedin.com/](https://www.linkedin.com/in/dilumini-lanarol-237975346/]">
+  <a href="https://www.linkedin.com/in/dilumini-lanarol-237975346/">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin"/>
   </a>
 </p>
