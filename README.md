@@ -11,14 +11,7 @@
 
 ---
 
-###  About Me
 
-- 🎓 I'm a Computer Science undergraduate at UCSC.
-- 🌐 Interested in Networking, Cybersecurity, and Information Technology.
-- 🤖 Exploring Artificial Intelligence and Machine Learning.
-- 💻 Enjoy learning new technologies and building practical projects.
-- 🚀 Currently working on an AI-Powered Network Intrusion Detection System.
-- 🌱 Always learning, improving, and growing in the tech world.
 
 ### 🛠️ Technologies & Tools
 
