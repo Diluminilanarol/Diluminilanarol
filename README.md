@@ -11,7 +11,7 @@
 
 ---
 
-### 🌸 About Me
+###  About Me
 
 - 🎓 I'm a Computer Science undergraduate at UCSC.
 - 🌐 Interested in Networking, Cybersecurity, and Information Technology.
